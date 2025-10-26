@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Our Voice, Our Rights — Maharashtra</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Our Voice, Our Rights</h1>
+      <h2>Maharashtra</h2>
+    </header>
+
+    <main>
+      <div class="controls">
+        <button id="detectBtn">Detect my District (Geolocation)</button>
+        <select id="districtSelect"></select>
+        <button id="loadBtn">Load Data</button>
+      </div>
+
+      <div id="kpiRow" class="kpi-row">
+        <!-- KPI tiles will be injected here -->
+      </div>
+
+      <div id="trend" class="trend">
+        <canvas id="trendChart" width="400" height="120"></canvas>
+      </div>
+
+      <div class="note" id="note"></div>
+    </main>
+
+    <footer>
+      <small>Sample demo — uses cached snapshot. For production, backend syncs daily from data.gov.in</small>
+    </footer>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
